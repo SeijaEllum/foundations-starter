@@ -1,5 +1,6 @@
-"These are the code loops and print statements that will be printed out to for the matching cards. Code loop A will be matched with Print Statement 5, Code loop B will be matched with Print Statement 3, and so on."
-
+#These are the code loops and print statements that will be printed out for the matching cards.
+#Code loop A will be matched with Print Statement 5, Code loop B will be matched with Print Statement 3, and so on.
+#Print statements will not be printed commented out, done here for ease of running and checking code.
 
 """Code loop A"""
 def n_test():
@@ -57,14 +58,12 @@ def q_test():
 #NameError: name 'm' is not defined
 
 """Code loop E"""
-#def y_test():
-#     
-#     for y in range(1, 22):
-#         if y % 2 == 1:
-#         if y % 3 == 0:
-#         if y % 5 != 0:
-#                     print("The integers meeting these conditions are: ", y)
-# 
+def y_test():     
+    for y in range(1, 22):
+        if y % 2 == 1:
+            if y % 3 == 0:
+                if y % 5 != 0:
+                    print("The integers meeting these conditions are: ", y)
 
 """Print statement 4"""
 #IndentationError: expected an indented block after 'if' statement
@@ -101,5 +100,5 @@ def main():
     #m_test()
     #q_test()
     #y_test()
-    z_test()
+    #z_test()
     #k_test()

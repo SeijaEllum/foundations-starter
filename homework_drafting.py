@@ -7,7 +7,7 @@ Peers: (add any collaborators)
 References: (anything you checked to solve this)
 """
 #imported modules
-import statistics #lets us use mean, median, mode
+import statistics #how we use mean, median, mode
 
 def main ():
 
@@ -16,7 +16,8 @@ def main ():
 
     def read_five_numbers():
 #input five integers
-        numbers = input("Integer 1: ")
+        numbers = input("Integer 1: "), ("Integer 2: "), ("Integer 3: "), ("Integer 4: "), ("Integer 5: ")
+        sum = ("The sum of your integers =", (sum(numbers)))        
     
 
 
