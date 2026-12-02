@@ -82,7 +82,7 @@ def q_test():
 def y_test():     
     for y in range(1, 22):
         if y % 2 == 1:
-            if y % 3 == 0:
+        if y % 3 == 0:
                 if y % 5 != 0:
                     print("The integers meeting these conditions are: ", y)
 

@@ -10,24 +10,28 @@ References: (anything you checked to solve this)
 #3. Being able to successfully write if/elif/else statements based on that sum
 
 """Full Student Instructions"""
-#1. 
+#1. Ask the user for 5 seperate integer inputs
+#2. Store the integers in a list
+#3. Find and print the sum of the integers with the statement "The sum is:" , use if/else/elif statements to generate the correct outcomes for the steps below
+#4. If the sum is greater than or equal to 20 and less than 40, print the numbers in ascending order with the statement "The integers in ascending order are:"
+#5. If the sum is less than 20, print the mean with the statement "The mean is:"
+#6. If the sum is greater than 40, print the statement "That's a big sum!"
 
 
 """Starter Code"""
+# Task 1:
+
 
 
 
 """Example Solution"""
 
-#imported modules
-import statistics #how we use mean, median, mode
-
 def main ():
-    
-# Task 1:
-# complete the function input_five_integers here
 
-    def read_five_numbers():   
+    def your_five_numbers():
+        
+# Task 1:
+# Ask user for five integer inputs, store them in a list
 
 # Create an empty list to store the five integers
         numbers = []
@@ -41,24 +45,32 @@ def main ():
             
         return numbers
 
-# Calculate the sum of the five integers
-    numbers = read_five_numbers()
+# Store in the list
+    numbers = your_five_numbers()
+    
+# Task 2:
+# Find and print the sum of the five integers
 
 # Find the sum
     total = sum(numbers)
 
 # Print the sum
     print("The sum is:", total)
-
+    
+#Task 3: 
 # Determine what to do based on the sum
+
+# If the sum is greater than or equal to 20 and less than 40
     if total >= 20 and total < 40:
         numbers.sort()
         print("The integers in ascending order are:", numbers)
 
+# If the sum is less than 20
     elif total < 20:
         mean = total / 5
-        print("The average is:", mean)
+        print("The mean is:", mean)
 
+# If the sum is greater than or equal to 40
     else:
         print("That's a big sum!")
 
