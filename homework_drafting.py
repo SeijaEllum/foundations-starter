@@ -1,19 +1,29 @@
-#Being able to take in user inputs and being able to successfully write if/elif/else structures to achieve a certain goal.
-#Some sort of program that takes in user inputs, maybe it takes in integers, evaluates them, and then does something with them based on the numbers inputed.
-#Maybe takes in 5 integers, returns the sum, and then orders/averages/etc them based on what the sum is.
-
-#This document isn't completely structured as a homework because I thought that, for the first prototype, I'd focus on creating the solution and then make it more homework like for the next prototype.
-
 """
 Name: (your name)
 Peers: (add any collaborators)
 References: (anything you checked to solve this)
 """
+
+"""Learning Outcomes"""
+#1. Being able to ask for and take in user inputs
+#2. Being able to evaluate the sum of multiple inputs
+#3. Being able to successfully write if/elif/else statements based on that sum
+
+"""Full Student Instructions"""
+#1. 
+
+
+"""Starter Code"""
+
+
+
+"""Example Solution"""
+
 #imported modules
 import statistics #how we use mean, median, mode
 
 def main ():
-
+    
 # Task 1:
 # complete the function input_five_integers here
 
