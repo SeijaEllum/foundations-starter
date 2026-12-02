@@ -19,6 +19,16 @@ References: (anything you checked to solve this)
 
 
 """Starter Code"""
+def main():
+    
+    def your_five_numbers():
+        
+
+        
+        
+if __name__ == "__main__":
+    main()
+
 # Task 1:
 
 
@@ -28,42 +38,45 @@ References: (anything you checked to solve this)
 
 def main ():
 
-    def your_five_numbers():
+    def your_five_integers():
         
 # Task 1:
 # Ask user for five integer inputs, store them in a list
 
 # Create an empty list to store the five integers
-        numbers = []
+        integers = []
 
 # Ask the user to enter five integers
         for i in range(5):
             while True:
-                number = int(input("Enter an integer: "))
-                numbers.append(number)
+                integer = int(input("Enter an integer: "))
+                integers.append(integer)
                 break
             
-        return numbers
+        return integers
 
 # Store in the list
-    numbers = your_five_numbers()
+    integers = your_five_integers()
     
 # Task 2:
+
+        
 # Find and print the sum of the five integers
 
 # Find the sum
-    total = sum(numbers)
+    total = sum(integers)
 
 # Print the sum
     print("The sum is:", total)
     
 #Task 3: 
+    
 # Determine what to do based on the sum
 
 # If the sum is greater than or equal to 20 and less than 40
     if total >= 20 and total < 40:
-        numbers.sort()
-        print("The integers in ascending order are:", numbers)
+        integers.sort()
+        print("The integers in ascending order are:", integers)
 
 # If the sum is less than 20
     elif total < 20:
