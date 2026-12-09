@@ -25,95 +25,88 @@
 """Code loop A"""
 
 def n_test():
-    
+    print("The integers meeting these conditions are:", end = " ")
     for n in range(1, 41):
         if n % 2 == 1:
             if n % 3 == 0:
                 if n % 5 != 0:
-                    print("The integers meeting these conditions are: ", n)
+                    print( n, end = " ")
 
 """Print statement 5"""
-# The integers meeting these conditions are:  3
-# The integers meeting these conditions are:  9
-# The integers meeting these conditions are:  21
-# The integers meeting these conditions are:  27
-# The integers meeting these conditions are:  33
-# The integers meeting these conditions are:  39
+# The integers meeting these conditions are:  3 9 21 27 33 39
 
 """Code loop B"""
 def x_test():
-    
+    print("The integers meeting these conditions are:", end = " ")
     for x in range(1, 22):
         if x % 2 == 1:
             if x % 3 == 0:
                 if x % 5 != 0:
-                    print("The integers meeting these conditions are: ", x)
+                    print(x, end = " ")
 
 """Print statement 3"""
-# The integers meeting these conditions are:  3
-# The integers meeting these conditions are:  9
-# The integers meeting these conditions are:  21
+# The integers meeting these conditions are:  3 9 21
 
 """Code loop C"""
 def m_test():
-    
+    print("The integers meeting these conditions are:", end = " ")
     for m in range(1,20):
         if m % 2 != 1:
             if m % 7 == 0:
                 if m % 5 != 0:
-                    print("The integers meeting these conditions are: ", m)
+                    print(m, end = " ")
                     
 """Print statement 2"""
 #The integers meeting these conditions are:  14
 
 """Code loop D"""
 def q_test():
+    print("The integers meeting these conditions are:", end = " ")
     for q in range(1,41):
         if m % 2 == 1:
             if q % 3 == 0:
                 if q % 5 != 0:
-                    print("The integers meeting these conditions are: ", q)
+                    print(q, end = " ")
 
 
 """Print statement 1"""
 #NameError: name 'm' is not defined
 
 """Code loop E"""
-def y_test():     
+def y_test():
+    print("The integers meeting these conditions are:", end = " ")
     for y in range(1, 22):
         if y % 2 == 1:
         if y % 3 == 0:
                 if y % 5 != 0:
-                    print("The integers meeting these conditions are: ", y)
+                    print(y, end = " ")
 
 """Print statement 4"""
 #IndentationError: expected an indented block after 'if' statement
 
 """Code loop F"""
 def z_test():
+    print("The integers meeting these conditions are:", end = " ")
     for z in range(1,55):
         if z % 8 == 0:
             if z % 5 != 0:
-                print("The integers meeting these conditions are: ", z)
+                print(z, end = " ")
 
 
 """Print statement 7"""
-#The integers meeting these conditions are: 8
-#The integers meeting these conditions are: 16
-#The integers meeting these conditions are: 24
-#The integers meeting these conditions are: 32
+# The integers meeting these conditions are: 8 16 24 32 
 
 """Code loop G"""
 def k_test():
+    print("The integers meeting these conditions are:", end = " ")
     for k in range(3,21):
         if k % 2 == 1:
             if k % 3 == 0:
                 if k % 5 != 0:
-                    print("The integers meeting these conditions are: ", k)
+                    print(k, end = " ")
 
 """Print statement 6"""
-# The integers meeting these conditions are:  3
-# The integers meeting these conditions are:  9
+#The integers meeting these conditions are:  3 9
 
 def main():
     #n_test()
