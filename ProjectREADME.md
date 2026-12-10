@@ -29,12 +29,12 @@ Step-by-Step Instructor Guide -
 4. The instructor checks their work and tells which, if any, are wrong
 5. If any are wrong, the students repeat until they have them all right, and then tell the instructor where they went wrong with each incorrect match
 
-"Notes - 
+Notes - 
  - Would help students make less mistakes when both tracing and debugging loops, by practicing working through different loop structures and understanding the results they would produce.
 - Having students trace the code before matching it to an output also helps address misunderstandings about loop behavior and errors.
 - The instructor's feedback also gives students an opportunity to explain and correct their reasoning.
 
-"""Materials List"""
+Materials List
 1. These code loops and print statements will be printed out and cut up
 2. The print statements won't be printed commented out, just done here for ease of running
 3. Each student or student group receives a bag with all of the loops and statements mixed together
