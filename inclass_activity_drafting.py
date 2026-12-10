@@ -99,7 +99,7 @@ def z_test():
 """Code loop G"""
 def k_test():
     print("The integers meeting these conditions are:", end = " ")
-    for k in range(3,21):
+    for k in range(3,21): 
         if k % 2 == 1:
             if k % 3 == 0:
                 if k % 5 != 0:
