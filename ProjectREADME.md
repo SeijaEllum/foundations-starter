@@ -1,6 +1,6 @@
 CSC110 Final Project | Seija Ellum | Foundations Path
 
-HOMEWORK:
+HOMEWORK: 
 
 Learning Outcomes - 
 1. Being able to ask for and take in user inputs
