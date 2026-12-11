@@ -14,6 +14,7 @@ Full Instructions -
 4. If the sum is greater than or equal to 20 and less than 40, print the numbers in ascending order with the statement "The integers in ascending order are:"
 5. If the sum is less than 20, print the mean with the statement "The mean is:"
 6. If the sum is greater than or equal to 40, print the statement "That's a big sum!"
+7. The file HW_starter_code.py has the starter code for this assignment, while the file homework_drafting.py has these instructions and my sample solution
 
 IN-CLASS ACTIVITY:
 
@@ -33,10 +34,11 @@ Notes -
  - Would help students make less mistakes when both tracing and debugging loops, by practicing working through different loop structures and understanding the results they would produce.
 - Having students trace the code before matching it to an output also helps address misunderstandings about loop behavior and errors.
 - The instructor's feedback also gives students an opportunity to explain and correct their reasoning.
+- To take this activity further, students could design their own matching game to show they understand the connection between code loops and their respective print statements
 
 Materials List
 1. These code loops and print statements will be printed out and cut up
-2. The print statements won't be printed commented out, just done here for ease of running
+2. The print statements won't be printed commented out, just done in this file for ease of running
 3. Each student or student group receives a bag with all of the loops and statements mixed together
 4. The instructor has a sheet that has the correct matches: Code loop A with Print statement 5 etc
 
