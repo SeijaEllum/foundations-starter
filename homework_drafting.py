@@ -24,49 +24,48 @@ def main ():
     def your_five_integers():
         
 # Task 1:
-"""Ask user for five integer inputs and store them in a list"""
+        """Ask user for five integer inputs and store them in a list"""
 
 # Create an empty list to store the five integers
-        integers = []
+integers = []
 
 # Ask the user to enter five integers
-        for i in range(5):
-            while True:
-                integer = int(input("Enter an integer: "))
-                integers.append(integer)
-                break
-            
-        return integers
+for i in range(5):
+    while True:
+        integer = int(input("Enter an integer: "))
+        integers.append(integer)
+        break
 
 # Store in the list
-    integers = your_five_integers()
+        integers = your_five_integers()
     
 # Task 2:
 """Find and print the sum of the five integers"""
 
 # Find the sum of the integers
-    total = sum(integers)
+total = sum(integers)
 
 # Print the sum of the integers
-    print("The sum is:", total)
+print("The sum is:", total)
     
 # Task 3: 
     
 """Based on the sum: either sort the integers, find the mean, or print "That's a big sum!" """
 
 # If the sum is greater than or equal to 20 and less than 40
-    if total >= 20 and total < 40:
-        integers.sort()
-        print("The integers in ascending order are:", integers)
+if total >= 20 and total < 40:
+    integers.sort()
+    print("The integers in ascending order are:", integers)
 
 # If the sum is less than 20
-    elif total < 20:
-        mean = total / 5
-        print("The mean is:", mean)
+elif total < 20:
+    mean = total / 5
+    print("The mean is:", mean)
 
 # If the sum is greater than or equal to 40
-    else:
-        print("That's a big sum!")
+else:
+    print("That's a big sum!")
+        
 
 if __name__ == "__main__":
     main()
